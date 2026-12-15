@@ -1,4 +1,7 @@
+"use client";
+
 import Image from "next/image";
+import { useEffect, useState } from "react";
 
 const products = [
   {
@@ -67,6 +70,22 @@ function Stars({ rating }: { rating: number }) {
 }
 
 export default function Flash_Sale() {
+  const [secondsLeft, setSecondsLeft] = useState(
+    16 * 24 * 60 * 60 + 1 * 60 * 60 + 51 * 60 + 8,
+  );
+
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      setSecondsLeft((current) => Math.max(0, current - 1));
+    }, 1000);
+    return () => window.clearInterval(timer);
+  }, []);
+
+  const days = Math.floor(secondsLeft / 86400);
+  const hours = Math.floor((secondsLeft % 86400) / 3600);
+  const minutes = Math.floor((secondsLeft % 3600) / 60);
+  const seconds = secondsLeft % 60;
+
   return (
     <section
       aria-labelledby="flash-sale-title"
@@ -92,10 +111,10 @@ export default function Flash_Sale() {
           </p>
           <div className="flex items-center gap-3 rounded-full bg-[#d95013] px-4 py-2 text-white sm:gap-5">
             {[
-              ["16", "DAYS"],
-              ["07", "HOURS"],
-              ["53", "MINS"],
-              ["47", "SECS"],
+              [String(days).padStart(2, "0"), "DAYS"],
+              [String(hours).padStart(2, "0"), "HOURS"],
+              [String(minutes).padStart(2, "0"), "MINS"],
+              [String(seconds).padStart(2, "0"), "SECS"],
             ].map(([value, label]) => (
               <div
                 key={label}

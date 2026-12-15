@@ -87,7 +87,7 @@ export default function New_Products() {
 
         <div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-5 lg:gap-x-5">
           {products.map((product) => (
-            <article key={product.image} className="min-w-0">
+            <article key={product.image} className="group relative min-w-0 rounded-sm bg-white pb-2 transition duration-300 hover:z-20 hover:-translate-y-1 hover:shadow-[0_12px_30px_rgba(0,0,0,0.13)] focus-within:z-20">
               <div className="relative">
                 <span
                   className={`absolute left-[8%] top-0 z-10 grid h-[42px] w-[42px] place-items-center rounded-full text-xs font-medium text-white ${product.badge === "NEW" ? "bg-[#69aa32]" : "bg-[#f15b1a]"}`}
@@ -102,12 +102,20 @@ export default function New_Products() {
                     sizes="(max-width: 639px) 50vw, (max-width: 1023px) 33vw, 20vw"
                     className="object-contain"
                   />
+                  <div className="absolute left-2 top-2 flex flex-col gap-2 opacity-0 transition-opacity duration-200 group-hover:opacity-100 group-focus-within:opacity-100">
+                    <Link href="/wishlist" aria-label={`Add ${product.name} to wishlist`} className="grid h-8 w-8 place-items-center rounded-full bg-white text-[#d85a1b] shadow-sm transition-colors hover:bg-[#d85a1b] hover:text-white">
+                      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" className="h-4 w-4"><path d="M20.8 8.8c0 5.1-8.8 11-8.8 11s-8.8-5.9-8.8-11A4.8 4.8 0 0 1 12 6.4a4.8 4.8 0 0 1 8.8 2.4Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" /></svg>
+                    </Link>
+                    <Link href={`/products?compare=${encodeURIComponent(product.name)}`} aria-label={`Compare ${product.name}`} className="grid h-8 w-8 place-items-center rounded-full bg-white text-[#d85a1b] shadow-sm transition-colors hover:bg-[#d85a1b] hover:text-white">
+                      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" className="h-4 w-4"><path d="M4 7h15m0 0-4-4m4 4-4 4M20 17H5m0 0 4-4m-4 4 4 4" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                    </Link>
+                  </div>
                 </div>
               </div>
 
               <div className="mt-4">
                 <Rating rating={product.rating} />
-                <h3 className="mt-3 truncate text-center text-xs text-[#222]">
+                <h3 className="mt-3 truncate text-center text-xs text-[#222] transition-colors group-hover:text-[#d85a1b]">
                   {product.name}
                 </h3>
                 <div className="mt-2 flex min-h-5 items-center justify-center gap-2 text-sm">
@@ -132,6 +140,14 @@ export default function New_Products() {
                     />
                   ))}
                 </div>
+              </div>
+              <div className="absolute inset-x-0 top-full grid -translate-y-2 grid-cols-2 opacity-0 transition-all duration-200 group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:translate-y-0 group-focus-within:opacity-100">
+                <Link href={`/cart?add=${encodeURIComponent(product.name)}`} aria-label={`Add ${product.name} to cart`} className="grid h-9 place-items-center border-r border-white/30 bg-[#ec580d] text-white hover:bg-[#d94c05]">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" className="h-4 w-4"><path d="M3 4h2l2 12h11l3-8H6" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /><circle cx="9" cy="20" r="1" fill="currentColor" /><circle cx="17" cy="20" r="1" fill="currentColor" /></svg>
+                </Link>
+                <Link href={`/products?view=${encodeURIComponent(product.name)}`} aria-label={`View ${product.name}`} className="grid h-9 place-items-center bg-[#ec580d] text-white hover:bg-[#d94c05]">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" className="h-4 w-4"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z" stroke="currentColor" strokeWidth="1.6" /><circle cx="12" cy="12" r="2.5" stroke="currentColor" strokeWidth="1.6" /></svg>
+                </Link>
               </div>
             </article>
           ))}

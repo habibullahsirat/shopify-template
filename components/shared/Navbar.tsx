@@ -1,4 +1,5 @@
 import Link from "next/link";
+import CategoryMegaMenu from "@/components/shared/CategoryMegaMenu";
 
 const navLinks = ["Home", "Shop", "Page", "Blog", "Contact Us", "About Us"];
 
@@ -85,19 +86,6 @@ function CartIcon() {
   );
 }
 
-function MenuIcon() {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" className="h-5 w-5">
-      <path
-        d="M3 6h18M3 12h18M3 18h18"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-      />
-    </svg>
-  );
-}
-
 const actions = [
   { label: "Account", icon: <UserIcon /> },
   { label: "Wishlist", icon: <HeartIcon />, count: "0" },
@@ -107,7 +95,7 @@ const actions = [
 
 export default function Navbar() {
   return (
-    <header className="w-full text-white">
+    <header className="sticky top-0 z-50 w-full text-white">
       <div className="bg-[#d94a0b] text-[11px] sm:text-xs">
         <div className="mx-auto flex min-h-10 max-w-[1120px] items-center justify-between gap-3 px-4">
           <p className="hidden font-medium sm:block">
@@ -129,9 +117,9 @@ export default function Navbar() {
             <button
               type="button"
               className="hidden items-center gap-1 sm:flex"
-              aria-label="Currency: GBP"
+              aria-label="Currency: BDT"
             >
-              <span>🇬🇧</span> GBP <span className="text-white/70">⌄</span>
+              <span className="relative inline-flex h-3 w-5 items-center justify-center rounded-[1px] bg-[#006a4e]"><span className="h-2.5 w-2.5 rounded-full bg-[#f42a41]" /></span> BDT <span className="text-white/70">⌄</span>
             </button>
             <button
               type="button"
@@ -224,15 +212,7 @@ export default function Navbar() {
 
       <nav aria-label="Main navigation" className="bg-[#ec5609]">
         <div className="mx-auto flex max-w-[1120px] items-stretch justify-between px-4">
-          <Link
-            href="#"
-            className="flex shrink-0 items-center gap-2 bg-[#df4d06] px-4 py-3 text-xs font-semibold uppercase tracking-wide sm:px-5"
-          >
-            <MenuIcon />
-            <span className="hidden sm:inline">Shop by categories</span>
-            <span className="sm:hidden">Categories</span>
-            <span aria-hidden="true">⌄</span>
-          </Link>
+          <CategoryMegaMenu />
           <div className="flex flex-1 items-center justify-center gap-4 overflow-x-auto px-3 sm:gap-8">
             {navLinks.map((link, index) => (
               <Link
@@ -249,10 +229,10 @@ export default function Navbar() {
             ))}
           </div>
           <Link
-            href="#"
+            href="/promotions"
             className="hidden shrink-0 items-center gap-2 py-3 pl-3 text-xs lg:flex"
           >
-            <span className="text-base">♧</span> Big promotion now!
+            <span className="text-base">🎁</span> Big promotion now!
           </Link>
         </div>
       </nav>
