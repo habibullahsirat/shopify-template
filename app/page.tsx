@@ -5,6 +5,7 @@ import New_Products from "@/components/New_Products";
 import Summer_Sale from "@/components/Summer_Sale";
 import Featured_Products from "@/components/Featured_Products";
 import New_Arrivals from "@/components/New_Arrivals";
+import Top_Trending from "@/components/Top_Trending";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <Summer_Sale />
       <Featured_Products />
       <New_Arrivals />
+      <Top_Trending />
     </main>
   );
 }
