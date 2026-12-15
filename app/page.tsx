@@ -9,6 +9,7 @@ import Top_Trending from "@/components/Top_Trending";
 import Winter_Sale from "@/components/Winter_Sale";
 import Women_Shop from "@/components/Women_Shop";
 import Spring_Sale from "@/components/Spring_Sale";
+import ShoeShop from "@/components/Shoe_Shop";
 
 export default function Home() {
   return (
@@ -24,6 +25,7 @@ export default function Home() {
       <Winter_Sale />
       <Women_Shop />
       <Spring_Sale />
+      <ShoeShop />
     </main>
   );
 }
