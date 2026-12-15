@@ -10,6 +10,9 @@ import Winter_Sale from "@/components/Winter_Sale";
 import Women_Shop from "@/components/Women_Shop";
 import Spring_Sale from "@/components/Spring_Sale";
 import ShoeShop from "@/components/Shoe_Shop";
+import Two_Sided from "@/components/Two_Sided";
+import Top_Brands from "@/components/Top_Brands";
+import Latest_News from "@/components/Latest_News";
 
 export default function Home() {
   return (
@@ -26,6 +29,9 @@ export default function Home() {
       <Women_Shop />
       <Spring_Sale />
       <ShoeShop />
+      <Two_Sided />
+      <Top_Brands />
+      <Latest_News />
     </main>
   );
 }
