@@ -6,6 +6,7 @@ import Summer_Sale from "@/components/Summer_Sale";
 import Featured_Products from "@/components/Featured_Products";
 import New_Arrivals from "@/components/New_Arrivals";
 import Top_Trending from "@/components/Top_Trending";
+import Winter_Sale from "@/components/Winter_Sale";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
       <Featured_Products />
       <New_Arrivals />
       <Top_Trending />
+      <Winter_Sale />
     </main>
   );
 }
