@@ -117,7 +117,10 @@ export default function Navbar() {
             </Link>
           </p>
           <div className="ml-auto flex items-center gap-3 sm:gap-7">
-            <Link href="/" className="flex items-center gap-1.5 whitespace-nowrap">
+            <Link
+              href="/"
+              className="flex items-center gap-1.5 whitespace-nowrap"
+            >
               <span aria-hidden="true">▣</span> Track Order
             </Link>
             <a href="mailto:admin@gmail.com" className="hidden sm:block">
@@ -234,7 +237,11 @@ export default function Navbar() {
             {navLinks.map((link, index) => (
               <Link
                 key={link}
-                href={index === 0 ? "/" : `/${link.toLowerCase().replaceAll(" ", "-")}`}
+                href={
+                  index === 0
+                    ? "/"
+                    : `/${link.toLowerCase().replaceAll(" ", "-")}`
+                }
                 className={`whitespace-nowrap py-3 text-[10px] uppercase tracking-wide sm:text-xs ${index === 0 ? "border-b border-white font-medium" : "hover:text-white/80"}`}
               >
                 {link}
