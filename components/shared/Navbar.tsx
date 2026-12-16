@@ -1,6 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
 import CategoryMegaMenu from "@/components/shared/CategoryMegaMenu";
+import MobileMenu from "@/components/shared/MobileMenu";
+import MobileSearch from "@/components/shared/MobileSearch";
 
 const navLinks = ["Home", "Shop", "Page", "Blog", "Contact Us", "About Us"];
 
@@ -96,16 +98,16 @@ function CartIcon() {
 }
 
 const actions = [
-  { label: "Account", icon: <UserIcon /> },
-  { label: "Wishlist", icon: <HeartIcon />, count: "0" },
-  { label: "Compare", icon: <CompareIcon />, count: "0" },
-  { label: "Cart", icon: <CartIcon />, count: "0" },
+  { label: "Account", href: "/account", icon: <UserIcon /> },
+  { label: "Wishlist", href: "/wishlist", icon: <HeartIcon />, count: "0" },
+  { label: "Compare", href: "/compare", icon: <CompareIcon />, count: "0" },
+  { label: "Cart", href: "/cart", icon: <CartIcon />, count: "0" },
 ];
 
 export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 w-full text-white">
-      <div className="bg-[#d94a0b] text-[11px] sm:text-xs">
+      <div className="hidden bg-[#d94a0b] text-[11px] sm:text-xs lg:block">
         <div className="mx-auto flex min-h-10 max-w-[1120px] lg:max-w-[1200px] items-center justify-between gap-3 px-4">
           <p className="hidden font-medium sm:block">
             LIKE THIS STORE? GET THE TOP MARKET THEME{" "}
@@ -141,8 +143,10 @@ export default function Navbar() {
         </div>
       </div>
 
-      <div className="bg-[#f35a0b]">
-        <div className="mx-auto flex max-w-[1120px] lg:max-w-[1200px] items-center justify-between gap-5 px-4 py-3.5">
+      <div className="relative bg-[#f35a0b]">
+        <div className="mx-auto flex max-w-[1120px] items-center justify-between gap-0 px-3 py-3 sm:px-4 lg:max-w-[1200px] lg:gap-5 lg:py-3.5">
+          <MobileMenu />
+
           <Link
             href="/"
             className="shrink-0"
@@ -155,13 +159,15 @@ export default function Navbar() {
               height={102}
               unoptimized
               priority
-              className="h-auto w-[150px] sm:w-[180px]"
+              className="h-auto w-[118px] min-[390px]:w-[130px] sm:w-[150px] lg:w-[180px]"
             />
           </Link>
 
+          <MobileSearch />
+
           <form
             action="/search"
-            className="hidden h-[38px] min-w-0 flex-1 items-center overflow-hidden rounded-full bg-white text-[#222] md:flex"
+            className="hidden h-[38px] min-w-0 flex-1 items-center overflow-hidden rounded-full bg-white text-[#222] lg:flex"
           >
             <input
               name="q"
@@ -182,11 +188,29 @@ export default function Navbar() {
             </button>
           </form>
 
-          <div className="flex shrink-0 items-center gap-3 sm:gap-5">
+          <div className="flex shrink-0 items-center gap-1 lg:hidden">
+            {[actions[0], actions[1], actions[3]].map((item) => (
+              <Link
+                key={item.label}
+                href={item.href}
+                aria-label={item.label}
+                className="relative grid h-8 w-8 place-items-center text-white transition-opacity hover:opacity-75"
+              >
+                <span className="[&>svg]:h-5 [&>svg]:w-5">{item.icon}</span>
+                {item.count !== undefined && (
+                  <span className="absolute right-0 top-0 grid h-3.5 min-w-3.5 place-items-center rounded-full bg-[#68c443] px-1 text-[9px] font-bold leading-none text-white">
+                    {item.count}
+                  </span>
+                )}
+              </Link>
+            ))}
+          </div>
+
+          <div className="hidden shrink-0 items-center gap-3 sm:gap-5 lg:flex">
             {actions.map((item) => (
               <Link
                 key={item.label}
-                href="/"
+                href={item.href}
                 className="relative flex min-w-8 flex-col items-center gap-1 text-[10px] leading-none sm:min-w-12 sm:text-xs"
               >
                 <span className="relative">
@@ -202,29 +226,9 @@ export default function Navbar() {
             ))}
           </div>
         </div>
-        <div className="px-4 pb-3 md:hidden">
-          <form
-            action="/search"
-            className="flex h-10 items-center overflow-hidden rounded-full bg-white text-[#222]"
-          >
-            <input
-              name="q"
-              placeholder="Search for products"
-              className="min-w-0 flex-1 px-4 text-sm outline-none placeholder:text-gray-400"
-              aria-label="Search for products"
-            />
-            <button
-              type="submit"
-              aria-label="Search"
-              className="mr-1.5 grid h-8 w-8 shrink-0 place-items-center rounded-full bg-[#69a931] text-white"
-            >
-              <SearchIcon />
-            </button>
-          </form>
-        </div>
       </div>
 
-      <nav aria-label="Main navigation" className="bg-[#ec5609]">
+      <nav aria-label="Main navigation" className="hidden bg-[#ec5609] lg:block">
         <div className="mx-auto flex max-w-[1120px] lg:max-w-[1200px] items-stretch justify-between px-4">
           <CategoryMegaMenu />
           <div className="flex flex-1 items-center justify-center gap-4 overflow-x-auto px-3 sm:gap-8">
