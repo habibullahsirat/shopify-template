@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import CategoryMegaMenu from "@/components/shared/CategoryMegaMenu";
 
 const navLinks = ["Home", "Shop", "Page", "Blog", "Contact Us", "About Us"];
@@ -144,13 +145,18 @@ export default function Navbar() {
         <div className="mx-auto flex max-w-[1120px] lg:max-w-[1200px] items-center justify-between gap-5 px-4 py-3.5">
           <Link
             href="/"
-            className="shrink-0 text-[27px] font-black leading-none tracking-tight text-[#171717] sm:text-[33px]"
+            className="shrink-0"
             aria-label="Top Market home"
           >
-            TOP{" "}
-            <span className="font-serif text-[30px] font-semibold italic tracking-normal text-white sm:text-[37px]">
-              market
-            </span>
+            <Image
+              src="/top-market-logo.svg"
+              alt="Top Market"
+              width={509}
+              height={102}
+              unoptimized
+              priority
+              className="h-auto w-[150px] sm:w-[180px]"
+            />
           </Link>
 
           <form
