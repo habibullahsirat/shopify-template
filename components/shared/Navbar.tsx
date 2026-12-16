@@ -3,6 +3,14 @@ import CategoryMegaMenu from "@/components/shared/CategoryMegaMenu";
 
 const navLinks = ["Home", "Shop", "Page", "Blog", "Contact Us", "About Us"];
 
+function ChevronDownIcon() {
+  return (
+    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" className="h-3 w-3">
+      <path d="m4 6 4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
 function SearchIcon() {
   return (
     <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" className="h-4 w-4">
@@ -119,14 +127,14 @@ export default function Navbar() {
               className="hidden items-center gap-1 sm:flex"
               aria-label="Currency: BDT"
             >
-              <span className="relative inline-flex h-3 w-5 items-center justify-center rounded-[1px] bg-[#006a4e]"><span className="h-2.5 w-2.5 rounded-full bg-[#f42a41]" /></span> BDT <span className="text-white/70">⌄</span>
+              <span className="relative inline-flex h-3 w-5 items-center justify-center rounded-[1px] bg-[#006a4e]"><span className="h-2.5 w-2.5 rounded-full bg-[#f42a41]" /></span> BDT <span className="text-white/70"><ChevronDownIcon /></span>
             </button>
             <button
               type="button"
               className="flex items-center gap-1"
               aria-label="Language: English"
             >
-              English <span className="text-white/70">⌄</span>
+              English <span className="text-white/70"><ChevronDownIcon /></span>
             </button>
           </div>
         </div>
@@ -156,7 +164,7 @@ export default function Navbar() {
               aria-label="Search for products"
             />
             <label className="flex h-full items-center gap-2 border-l border-gray-100 px-4 text-xs whitespace-nowrap">
-              All Categories <span className="text-gray-500">⌄</span>
+              All Categories <span className="text-gray-500"><ChevronDownIcon /></span>
               <span className="sr-only">Category</span>
             </label>
             <button

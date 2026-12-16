@@ -241,9 +241,11 @@ export default function Footer() {
             <button
               type="submit"
               aria-label="Subscribe to newsletter"
-              className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-[#69aa32] text-lg leading-none text-white"
+              className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-[#69aa32] text-white"
             >
-              →
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true" className="h-4 w-4">
+                <path d="M3.5 10h12m0 0-5-5m5 5-5 5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
             </button>
           </form>
           <div className="mt-4 flex gap-3">

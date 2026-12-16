@@ -101,6 +101,22 @@ function MenuIcon() {
   );
 }
 
+function ChevronDownIcon() {
+  return (
+    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" className="h-3 w-3">
+      <path d="m4 6 4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+function ChevronRightIcon() {
+  return (
+    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" className="h-3.5 w-3.5 shrink-0">
+      <path d="m6 3 5 5-5 5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
 export default function CategoryMegaMenu() {
   const [active, setActive] = useState(0);
   const [open, setOpen] = useState(false);
@@ -137,7 +153,7 @@ export default function CategoryMegaMenu() {
         <MenuIcon />
         <span className="hidden sm:inline">Shop by categories</span>
         <span className="sm:hidden">Categories</span>
-        <span aria-hidden="true" className={`transition-transform duration-200 ${open ? "rotate-180" : ""}`}>⌄</span>
+        <span aria-hidden="true" className={`transition-transform duration-200 ${open ? "rotate-180" : ""}`}><ChevronDownIcon /></span>
       </button>
 
       <div
@@ -155,7 +171,7 @@ export default function CategoryMegaMenu() {
               className={`flex w-full items-center justify-between border-b border-white/15 px-3 py-2.5 text-left text-[11px] transition-colors sm:px-5 sm:py-3 sm:text-xs ${active === index ? "bg-[#d94c05]" : "hover:bg-[#d94c05]"}`}
             >
               <span className="flex items-center gap-2.5"><span aria-hidden="true" className="w-4 text-center text-sm">{index < 2 ? "♙" : index === 3 ? "⌁" : "☷"}</span>{menu.name}</span>
-              <span aria-hidden="true" className="text-white/70">›</span>
+              <span aria-hidden="true" className="text-white/70"><ChevronRightIcon /></span>
             </button>
           ))}
         </aside>
