@@ -54,7 +54,7 @@ h2 {
 }
 
 .hero-slide-in {
-  animation: hero-slide-in 650ms ease-out both;
+  animation: hero-slide-in 1100ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .recent-purchase-in {
