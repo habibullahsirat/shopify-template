@@ -8,7 +8,7 @@ export default function New_Arrivals() {
         <Link
           href="/products?collection=new-arrivals"
           aria-label="See the whole new arrivals collection"
-          className="relative block aspect-[5.63/1] overflow-hidden rounded-[12px]"
+          className="card-hover relative block aspect-[5.63/1] overflow-hidden rounded-[12px]"
         >
           <Image
             src="/new-arrivals/collection-banner.jpg"

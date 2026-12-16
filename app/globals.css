@@ -61,6 +61,23 @@ h2 {
   animation: toast-in 450ms ease-out both;
 }
 
+.card-hover {
+  position: relative;
+  transition: transform 300ms ease, box-shadow 300ms ease;
+}
+
+@media (hover: hover) {
+  .card-hover:hover {
+    z-index: 20;
+    transform: translateY(-0.25rem);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.13);
+  }
+}
+
+.card-hover:focus-within {
+  z-index: 20;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

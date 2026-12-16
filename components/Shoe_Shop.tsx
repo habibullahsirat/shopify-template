@@ -63,7 +63,7 @@ export default function Shoe_Shop() {
 
         <div className="grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-4 sm:gap-x-3">
           {products.map((product) => (
-            <article key={product.image} className="min-w-0">
+            <article key={product.image} className="card-hover min-w-0">
               <div className="relative">
                 {product.badge && (
                   <span className="absolute left-1/2 top-0 z-10 grid h-[42px] w-[42px] -translate-x-1/2 place-items-center rounded-full bg-[#f15b1a] text-xs font-semibold text-white">

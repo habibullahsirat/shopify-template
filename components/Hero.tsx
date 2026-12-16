@@ -35,7 +35,7 @@ export default function Hero() {
     <section aria-label="Featured promotions" className="bg-white px-4 py-6 sm:py-8">
       <div className="mx-auto grid max-w-[1054px] grid-cols-1 gap-4 md:grid-cols-[2.08fr_1fr] md:gap-6">
         <div
-          className="overflow-hidden rounded-[14px] bg-white shadow-[0_12px_30px_rgba(0,0,0,0.06)]"
+          className="card-hover overflow-hidden rounded-[14px] bg-white shadow-[0_12px_30px_rgba(0,0,0,0.06)]"
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
           onFocus={() => setPaused(true)}
@@ -82,7 +82,7 @@ export default function Hero() {
 
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 md:grid-cols-1">
           {sideBanners.map((banner) => (
-            <div key={banner.src} className="relative aspect-[2.85/1] overflow-hidden rounded-[14px]">
+            <div key={banner.src} className="card-hover relative aspect-[2.85/1] overflow-hidden rounded-[14px]">
               <Image src={banner.src} alt={banner.alt} fill sizes="(max-width: 767px) 100vw, 32vw" className="object-cover" />
             </div>
           ))}

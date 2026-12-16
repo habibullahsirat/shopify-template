@@ -191,7 +191,7 @@ export default function CategoryMegaMenu() {
           </div>
           <div className="mt-5 grid grid-cols-1 gap-3 sm:mt-8 sm:grid-cols-3 sm:gap-4">
             {promoCards.map((promo) => (
-              <Link key={promo.title} href="/collections" className="relative flex h-[64px] items-center overflow-hidden rounded border border-[#e5e5e5] px-3 sm:h-[78px] sm:px-5">
+              <Link key={promo.title} href="/collections" className="card-hover relative flex h-[64px] items-center overflow-hidden rounded border border-[#e5e5e5] px-3 sm:h-[78px] sm:px-5">
                 <span className="relative z-10 text-[10px] font-semibold sm:text-xs">{promo.title}</span>
                 <Image src={promo.image} alt="" fill sizes="(max-width: 639px) 0px, 15vw" className="object-cover object-right opacity-70 transition-transform duration-300 hover:scale-105" />
                 <span className="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent" />

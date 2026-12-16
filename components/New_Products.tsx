@@ -87,7 +87,7 @@ export default function New_Products() {
 
         <div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-5 lg:gap-x-5">
           {products.map((product) => (
-            <article key={product.image} className="group relative min-w-0 rounded-sm bg-white pb-2 transition duration-300 hover:z-20 hover:-translate-y-1 hover:shadow-[0_12px_30px_rgba(0,0,0,0.13)] focus-within:z-20">
+            <article key={product.image} className="card-hover group min-w-0 rounded-sm bg-white pb-2">
               <div className="relative">
                 <span
                   className={`absolute left-[8%] top-0 z-10 grid h-[42px] w-[42px] place-items-center rounded-full text-xs font-medium text-white ${product.badge === "NEW" ? "bg-[#69aa32]" : "bg-[#f15b1a]"}`}

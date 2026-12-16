@@ -82,7 +82,7 @@ export default function Featured_Products() {
 
         <div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-5 lg:gap-x-3">
           {products.map((product) => (
-            <article key={product.image} className="min-w-0">
+            <article key={product.image} className="card-hover min-w-0">
               <div className="relative">
                 {product.badge && (
                   <span className="absolute left-1/2 top-0 z-10 grid h-[46px] w-[46px] -translate-x-1/2 place-items-center rounded-full bg-[#f25116] text-xs font-semibold text-white">

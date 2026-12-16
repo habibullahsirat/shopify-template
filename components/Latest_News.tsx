@@ -39,7 +39,7 @@ export default function Latest_News() {
 
         <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
           {articles.map((article) => (
-            <article key={article.image} className="min-w-0">
+            <article key={article.image} className="card-hover min-w-0">
               <div className="relative aspect-[243/308] overflow-hidden">
                 <Image
                   src={article.image}
