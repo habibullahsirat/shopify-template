@@ -65,7 +65,7 @@ function Rating({ rating }: { rating: number }) {
 export default function Featured_Products() {
   return (
     <section aria-labelledby="featured-products-heading" className="bg-white px-4 py-10 sm:py-12">
-      <div className="mx-auto max-w-[1170px]">
+      <div className="mx-auto max-w-[1170px] lg:max-w-[1200px]">
         <div className="mb-6 flex flex-col gap-5 sm:mb-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p className="text-[10px] font-medium uppercase tracking-wide text-[#69a832]">Future Product</p>

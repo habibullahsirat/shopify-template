@@ -185,7 +185,7 @@ export default function Footer() {
         aria-label="Shopping benefits"
         className="border-b border-white/[0.04]"
       >
-        <div className="mx-auto grid max-w-[1120px] grid-cols-1 gap-7 px-4 py-8 sm:grid-cols-2 sm:gap-8 lg:grid-cols-4 lg:py-9">
+        <div className="mx-auto grid max-w-[1120px] lg:max-w-[1200px] grid-cols-1 gap-7 px-4 py-8 sm:grid-cols-2 sm:gap-8 lg:grid-cols-4 lg:py-9">
           {benefits.map((benefit) => (
             <div key={benefit.title} className="flex items-center gap-7">
               <span className="shrink-0 text-[#69aa32]">{benefit.icon}</span>
@@ -202,7 +202,7 @@ export default function Footer() {
         </div>
       </section>
 
-      <div className="mx-auto grid max-w-[1120px] grid-cols-2 gap-x-8 gap-y-9 px-4 py-12 sm:grid-cols-3 md:grid-cols-5 md:gap-8 md:py-16">
+      <div className="mx-auto grid max-w-[1120px] lg:max-w-[1200px] grid-cols-2 gap-x-8 gap-y-9 px-4 py-12 sm:grid-cols-3 md:grid-cols-5 md:gap-8 md:py-16">
         {footerGroups.map((group) => (
           <section key={group.title}>
             <h2 className="mb-5 text-xs font-bold uppercase tracking-[0.14em]">
@@ -269,7 +269,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/15">
-        <div className="mx-auto flex max-w-[1120px] flex-col items-center justify-between gap-5 px-4 py-6 sm:flex-row">
+        <div className="mx-auto flex max-w-[1120px] lg:max-w-[1200px] flex-col items-center justify-between gap-5 px-4 py-6 sm:flex-row">
           <p className="text-[10px] font-bold uppercase tracking-[0.17em]">
             Copyright © 2021 Topmarket
           </p>

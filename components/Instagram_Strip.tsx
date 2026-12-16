@@ -12,7 +12,7 @@ const posts = [
 export default function Instagram_Strip() {
   return (
     <section aria-labelledby="instagram-heading" className="bg-white px-4 py-8 sm:py-10">
-      <div className="mx-auto max-w-[1054px]">
+      <div className="mx-auto max-w-[1054px] lg:max-w-[1200px]">
         <h2 id="instagram-heading" className="mb-5 text-center text-2xl font-semibold text-[#171717] sm:mb-6 sm:text-[26px]">
           Instagram #TOPMARKET
         </h2>

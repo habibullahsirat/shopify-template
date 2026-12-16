@@ -105,7 +105,7 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 w-full text-white">
       <div className="bg-[#d94a0b] text-[11px] sm:text-xs">
-        <div className="mx-auto flex min-h-10 max-w-[1120px] items-center justify-between gap-3 px-4">
+        <div className="mx-auto flex min-h-10 max-w-[1120px] lg:max-w-[1200px] items-center justify-between gap-3 px-4">
           <p className="hidden font-medium sm:block">
             LIKE THIS STORE? GET THE TOP MARKET THEME{" "}
             <Link href="/" className="underline underline-offset-2">
@@ -141,7 +141,7 @@ export default function Navbar() {
       </div>
 
       <div className="bg-[#f35a0b]">
-        <div className="mx-auto flex max-w-[1120px] items-center justify-between gap-5 px-4 py-3.5">
+        <div className="mx-auto flex max-w-[1120px] lg:max-w-[1200px] items-center justify-between gap-5 px-4 py-3.5">
           <Link
             href="/"
             className="shrink-0 text-[27px] font-black leading-none tracking-tight text-[#171717] sm:text-[33px]"
@@ -219,7 +219,7 @@ export default function Navbar() {
       </div>
 
       <nav aria-label="Main navigation" className="bg-[#ec5609]">
-        <div className="mx-auto flex max-w-[1120px] items-stretch justify-between px-4">
+        <div className="mx-auto flex max-w-[1120px] lg:max-w-[1200px] items-stretch justify-between px-4">
           <CategoryMegaMenu />
           <div className="flex flex-1 items-center justify-center gap-4 overflow-x-auto px-3 sm:gap-8">
             {navLinks.map((link, index) => (

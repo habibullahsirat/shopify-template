@@ -23,7 +23,7 @@ export default function Hero() {
     if (paused) return;
     const timer = window.setInterval(() => {
       setActiveSlide((current) => (current + 1) % slides.length);
-    }, 5000);
+    }, 2000);
     return () => window.clearInterval(timer);
   }, [paused]);
 
@@ -33,7 +33,7 @@ export default function Hero() {
 
   return (
     <section aria-label="Featured promotions" className="bg-white px-4 py-6 sm:py-8">
-      <div className="mx-auto grid max-w-[1054px] grid-cols-1 gap-4 md:grid-cols-[2.08fr_1fr] md:gap-6">
+      <div className="mx-auto grid max-w-[1054px] lg:max-w-[1200px] grid-cols-1 gap-4 md:grid-cols-[2.08fr_1fr] md:gap-6">
         <div
           className="card-hover overflow-hidden rounded-[14px] bg-white shadow-[0_12px_30px_rgba(0,0,0,0.06)]"
           onMouseEnter={() => setPaused(true)}

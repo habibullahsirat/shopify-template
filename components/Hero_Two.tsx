@@ -13,7 +13,7 @@ export default function Hero_Two() {
       aria-label="Shop by collection"
       className="bg-white px-4 py-6 sm:py-8"
     >
-      <div className="mx-auto grid max-w-[1054px] grid-cols-1 gap-5 md:grid-cols-[1fr_2.08fr] md:gap-[26px]">
+      <div className="mx-auto grid max-w-[1054px] lg:max-w-[1200px] grid-cols-1 gap-5 md:grid-cols-[1fr_2.08fr] md:gap-[26px]">
         <div className="relative aspect-[0.807/1] overflow-hidden rounded-[14px]">
           <Image
             src="/hero-two/women.jpg"

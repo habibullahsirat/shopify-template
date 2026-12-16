@@ -91,7 +91,7 @@ export default function Flash_Sale() {
       aria-labelledby="flash-sale-title"
       className="bg-white px-4 py-8 sm:py-10"
     >
-      <div className="relative mx-auto max-w-[1054px] rounded-xl border-2 border-[#d85a1b] px-4 pb-7 pt-[78px] sm:px-6">
+      <div className="relative mx-auto max-w-[1054px] lg:max-w-[1200px] rounded-xl border-2 border-[#d85a1b] px-4 pb-7 pt-[78px] sm:px-6">
         <div className="absolute -top-[28px] left-5 bg-white px-3 sm:left-6 sm:px-4">
           <h2
             id="flash-sale-title"

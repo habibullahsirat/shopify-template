@@ -52,7 +52,7 @@ function Rating({ rating }: { rating: number }) {
 export default function Top_Trending() {
   return (
     <section aria-labelledby="top-trending-heading" className="bg-white px-4 py-4 sm:py-5">
-      <div className="mx-auto max-w-[1054px]">
+      <div className="mx-auto max-w-[1054px] lg:max-w-[1200px]">
         <header className="mb-6 text-center sm:mb-7">
           <p className="text-[9px] font-medium uppercase tracking-wide text-[#69a832]">Future Product</p>
           <h2 id="top-trending-heading" className="mt-1 text-2xl font-semibold text-[#111] sm:text-[28px]">Top Trending</h2>

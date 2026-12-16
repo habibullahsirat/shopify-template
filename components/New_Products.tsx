@@ -72,7 +72,7 @@ export default function New_Products() {
       aria-labelledby="new-products-title"
       className="bg-white px-4 py-10 sm:py-12"
     >
-      <div className="mx-auto max-w-[1054px]">
+      <div className="mx-auto max-w-[1054px] lg:max-w-[1200px]">
         <div className="mb-7 text-center sm:mb-8">
           <p className="text-[9px] font-medium uppercase tracking-wide text-[#69a832]">
             Best Fashion Deals

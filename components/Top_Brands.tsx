@@ -11,7 +11,7 @@ const brands = [
 export default function Top_Brands() {
   return (
     <section aria-labelledby="popular-brands-heading" className="bg-white px-4 py-8 sm:py-10">
-      <div className="mx-auto max-w-[1054px]">
+      <div className="mx-auto max-w-[1054px] lg:max-w-[1200px]">
         <header className="mb-5 text-center sm:mb-6">
           <p className="text-[9px] font-medium uppercase tracking-wide text-[#69a832]">Latest Brands</p>
           <h2 id="popular-brands-heading" className="mt-1 text-2xl font-semibold text-[#111] sm:text-[28px]">Popular Brands</h2>

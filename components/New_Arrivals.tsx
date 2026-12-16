@@ -4,7 +4,7 @@ import Link from "next/link";
 export default function New_Arrivals() {
   return (
     <section aria-label="New arrivals" className="bg-white px-4 py-6 sm:py-8">
-      <div className="mx-auto max-w-[1054px]">
+      <div className="mx-auto max-w-[1054px] lg:max-w-[1200px]">
         <Link
           href="/products?collection=new-arrivals"
           aria-label="See the whole new arrivals collection"

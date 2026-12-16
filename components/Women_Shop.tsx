@@ -52,7 +52,7 @@ function Rating({ rating }: { rating: number }) {
 export default function Women_Shop() {
   return (
     <section aria-label="Shop women's collection" className="bg-white px-4 py-8 sm:py-10">
-      <div className="mx-auto grid max-w-[1054px] grid-cols-1 items-start gap-5 md:grid-cols-[232px_minmax(0,1fr)] md:gap-6">
+      <div className="mx-auto grid max-w-[1054px] lg:max-w-[1200px] grid-cols-1 items-start gap-5 md:grid-cols-[232px_minmax(0,1fr)] md:gap-6">
         <div className="relative mx-auto aspect-[0.551/1] w-full max-w-[300px] overflow-hidden rounded-[12px] md:mx-0 md:max-w-none">
           <Image
             src="/women-shop/women-banner.jpg"

@@ -31,7 +31,7 @@ const articles = [
 export default function Latest_News() {
   return (
     <section aria-labelledby="latest-news-heading" className="bg-white px-4 py-8 sm:py-10">
-      <div className="mx-auto max-w-[1054px]">
+      <div className="mx-auto max-w-[1054px] lg:max-w-[1200px]">
         <header className="mb-7 text-center sm:mb-8">
           <p className="text-[9px] font-medium uppercase tracking-wide text-[#69a832]">Best Fashion Deals</p>
           <h2 id="latest-news-heading" className="mt-1 text-2xl font-semibold text-[#111] sm:text-[28px]">Latest News</h2>
