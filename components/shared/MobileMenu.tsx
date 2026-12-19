@@ -20,26 +20,49 @@ const categories = [
   { name: "Accessories", links: ["Bags", "Jewelry", "Sunglasses"] },
   { name: "Beauty & Health", links: ["Makeup", "Skin Care", "Hair Care"] },
   { name: "Bags", links: ["Handbags", "Backpacks", "Travel Bags"] },
-  { name: "Electronics", links: ["Audio", "Mobile Accessories", "Smart Watches"] },
+  {
+    name: "Electronics",
+    links: ["Audio", "Mobile Accessories", "Smart Watches"],
+  },
   { name: "Home & Kitchen", links: ["Decor", "Bedding", "Cookware"] },
 ];
 
 function MenuIcon({ close = false }: { close?: boolean }) {
   return close ? (
     <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" className="h-5 w-5">
-      <path d="m6 6 12 12M18 6 6 18" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+      <path
+        d="m6 6 12 12M18 6 6 18"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+      />
     </svg>
   ) : (
     <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" className="h-5 w-5">
-      <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+      <path
+        d="M3 6h18M3 12h18M3 18h18"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+      />
     </svg>
   );
 }
 
 function Chevron({ open = false }: { open?: boolean }) {
   return (
-    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" className={`h-4 w-4 transition-transform duration-200 ${open ? "rotate-45" : ""}`}>
-      <path d="M8 3v10M3 8h10" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+    <svg
+      viewBox="0 0 16 16"
+      fill="none"
+      aria-hidden="true"
+      className={`h-4 w-4 transition-transform duration-200 ${open ? "rotate-45" : ""}`}
+    >
+      <path
+        d="M8 3v10M3 8h10"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+      />
     </svg>
   );
 }
@@ -47,7 +70,13 @@ function Chevron({ open = false }: { open?: boolean }) {
 function ChevronDown() {
   return (
     <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" className="h-3 w-3">
-      <path d="m4 6 4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path
+        d="m4 6 4 4 4-4"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
     </svg>
   );
 }
@@ -141,25 +170,49 @@ export default function MobileMenu() {
                   ))}
                   <div className="border-b border-gray-200 px-5 py-5 text-sm leading-7">
                     <p className="mb-1 font-medium">Need Help?</p>
-                    <a href="mailto:admin@gmail.com" className="block">Email: <strong>admin@gmail.com</strong></a>
-                    <a href="tel:+001145890215" className="block">Phone: <strong>+001 145 890 215</strong></a>
+                    <a href="mailto:admin@gmail.com" className="block">
+                      Email: <strong>admin@gmail.com</strong>
+                    </a>
+                    <a href="tel:+001145890215" className="block">
+                      Phone: <strong>+001 145 890 215</strong>
+                    </a>
                   </div>
-                  <button type="button" className="flex min-h-12 w-full items-center gap-2 border-b border-gray-200 px-5 text-sm">
-                    <span className="text-base" aria-hidden="true">🇧🇩</span> BDT <span className="text-gray-500"><ChevronDown /></span>
+                  <button
+                    type="button"
+                    className="flex min-h-12 w-full items-center gap-2 border-b border-gray-200 px-5 text-sm"
+                  >
+                    <span className="text-base" aria-hidden="true">
+                      🇧🇩
+                    </span>{" "}
+                    BDT{" "}
+                    <span className="text-gray-500">
+                      <ChevronDown />
+                    </span>
                   </button>
-                  <button type="button" className="flex min-h-12 w-full items-center gap-2 border-b border-gray-200 px-5 text-sm">
-                    English <span className="text-gray-500"><ChevronDown /></span>
+                  <button
+                    type="button"
+                    className="flex min-h-12 w-full items-center gap-2 border-b border-gray-200 px-5 text-sm"
+                  >
+                    English{" "}
+                    <span className="text-gray-500">
+                      <ChevronDown />
+                    </span>
                   </button>
                 </>
               ) : (
                 categories.map((category) => {
                   const expanded = expandedCategory === category.name;
                   return (
-                    <div key={category.name} className="border-b border-gray-200">
+                    <div
+                      key={category.name}
+                      className="border-b border-gray-200"
+                    >
                       <button
                         type="button"
                         aria-expanded={expanded}
-                        onClick={() => setExpandedCategory(expanded ? null : category.name)}
+                        onClick={() =>
+                          setExpandedCategory(expanded ? null : category.name)
+                        }
                         className="flex min-h-[51px] w-full items-center justify-between px-5 text-left text-sm"
                       >
                         {category.name}
